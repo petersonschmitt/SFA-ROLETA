@@ -62,7 +62,8 @@
   ],
   "semanaAtual": "2026-W49",
   "jaSorteados": [
-    "ph"
+    "ph",
+    "anderson"
   ],
   "historico": [
     {
@@ -406,6 +407,12 @@
       "nome": "PH",
       "semana": "2026-W49",
       "dataHora": "2026-12-01T12:32:37.252Z"
+    },
+    {
+      "id": "anderson",
+      "nome": "Anderson",
+      "semana": "2026-W49",
+      "dataHora": "2026-12-02T12:33:08.118Z"
     }
   ],
   "ultimaAtivacaoDiaria": "2026-12-02"
