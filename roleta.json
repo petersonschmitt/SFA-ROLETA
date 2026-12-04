@@ -14,11 +14,6 @@
       "foto": "https://raw.githubusercontent.com/petersonschmitt/SFA-ROLETA/main/fotos/anderson.png"
     },
     {
-      "id": "pedrolo",
-      "nome": "Pedrolo",
-      "ativo": false
-    },
-    {
       "id": "italo",
       "nome": "Italo",
       "ativo": true,
