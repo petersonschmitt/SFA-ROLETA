@@ -54,7 +54,8 @@
   ],
   "semanaAtual": "2026-W50",
   "jaSorteados": [
-    "roberson"
+    "roberson",
+    "ph"
   ],
   "historico": [
     {
@@ -422,6 +423,12 @@
       "nome": "Roberson",
       "semana": "2026-W50",
       "dataHora": "2026-12-08T12:32:32.472Z"
+    },
+    {
+      "id": "ph",
+      "nome": "PH",
+      "semana": "2026-W50",
+      "dataHora": "2026-12-09T12:33:05.639Z"
     }
   ],
   "ultimaAtivacaoDiaria": "2026-12-09"
