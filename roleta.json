@@ -16,7 +16,7 @@
     {
       "id": "italo",
       "nome": "Italo",
-      "ativo": false,
+      "ativo": true,
       "afastamento": null
     },
     {
@@ -424,5 +424,5 @@
       "dataHora": "2026-12-08T12:32:32.472Z"
     }
   ],
-  "ultimaAtivacaoDiaria": "2026-12-08"
+  "ultimaAtivacaoDiaria": "2026-12-09"
 }
