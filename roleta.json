@@ -23,7 +23,10 @@
       "id": "ph",
       "nome": "PH",
       "ativo": true,
-      "afastamento": null
+      "afastamento": {
+        "tipo": "ferias",
+        "ate": "2027-01-13"
+      }
     },
     {
       "id": "modesto",
