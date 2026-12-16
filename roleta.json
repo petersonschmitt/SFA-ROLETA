@@ -58,7 +58,8 @@
   ],
   "semanaAtual": "2026-W51",
   "jaSorteados": [
-    "dasa"
+    "dasa",
+    "roberson"
   ],
   "historico": [
     {
@@ -438,6 +439,12 @@
       "nome": "Dasa",
       "semana": "2026-W51",
       "dataHora": "2026-12-15T12:36:14.223Z"
+    },
+    {
+      "id": "roberson",
+      "nome": "Roberson",
+      "semana": "2026-W51",
+      "dataHora": "2026-12-16T12:43:35.811Z"
     }
   ],
   "ultimaAtivacaoDiaria": "2026-12-16"
