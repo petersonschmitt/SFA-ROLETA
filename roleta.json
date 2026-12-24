@@ -59,7 +59,8 @@
   "semanaAtual": "2026-W52",
   "jaSorteados": [
     "modesto",
-    "ewerling"
+    "ewerling",
+    "roberson"
   ],
   "historico": [
     {
@@ -469,6 +470,12 @@
       "nome": "Ewerling",
       "semana": "2026-W52",
       "dataHora": "2026-12-24T12:33:58.013Z"
+    },
+    {
+      "id": "roberson",
+      "nome": "Roberson",
+      "semana": "2026-W52",
+      "dataHora": "2026-12-24T12:35:15.639Z"
     }
   ],
   "ultimaAtivacaoDiaria": "2026-12-24"
