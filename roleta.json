@@ -57,7 +57,9 @@
     }
   ],
   "semanaAtual": "2026-W53",
-  "jaSorteados": [],
+  "jaSorteados": [
+    "modesto"
+  ],
   "historico": [
     {
       "id": "anderson",
@@ -472,6 +474,12 @@
       "nome": "Roberson",
       "semana": "2026-W52",
       "dataHora": "2026-12-24T12:35:15.639Z"
+    },
+    {
+      "id": "modesto",
+      "nome": "Modesto",
+      "semana": "2026-W53",
+      "dataHora": "2026-12-29T12:34:28.459Z"
     }
   ],
   "ultimaAtivacaoDiaria": "2026-12-29"
