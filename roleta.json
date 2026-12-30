@@ -10,13 +10,13 @@
     {
       "id": "anderson",
       "nome": "Anderson",
-      "ativo": false,
+      "ativo": true,
       "foto": "https://raw.githubusercontent.com/petersonschmitt/SFA-ROLETA/main/fotos/anderson.png"
     },
     {
       "id": "italo",
       "nome": "Italo",
-      "ativo": false,
+      "ativo": true,
       "afastamento": null
     },
     {
@@ -482,5 +482,5 @@
       "dataHora": "2026-12-29T12:34:28.459Z"
     }
   ],
-  "ultimaAtivacaoDiaria": "2026-12-29"
+  "ultimaAtivacaoDiaria": "2026-12-30"
 }
